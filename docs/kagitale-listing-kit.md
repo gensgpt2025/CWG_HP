@@ -1,141 +1,171 @@
 # KagiTale 出品編集キット（コピペ用）
 
-作成日: 2026-12-10（旧正月の編集画面を確認して更新）
-3商品のタグ・説明文（AI開示入り）を、そのまま貼り付けられる形でまとめた。
+作成日: 2026-12-10（旧正月・バレンタインの編集画面を確認して更新）
+各商品の直す点と、そのまま貼り付けられるタグ・説明文をまとめた。
 背景と理由は [kagitale-shop-diagnosis.md](./kagitale-shop-diagnosis.md) を参照。
 
 ---
 
-## ★ 旧正月の編集画面を確認した結果
+## ★ 確認結果のまとめ（旧正月・バレンタイン）
 
-**基本設定はほぼできている。** 直すのは細かい点だけ。
+**どちらも基本設定はできている。** 共通して直すのは次の4つ。
 
-| 項目 | 現状 | 対応 |
+1. 説明文の `**` を消す。Etsyでは太字にならず、記号のまま購入者に見えている
+2. 未入力の属性6件を埋める
+3. タグを2つずつ差し替える
+4. ショップセクションを作って割り当てる
+
+| 項目 | 旧正月 | バレンタイン |
 |---|---|---|
-| タイトル | 良い | 変更不要 |
-| タグ | **13個とも設定済み** | 2つだけ差し替え（3-B） |
-| カテゴリ | クリップアート＆画像ファイル（正しい） | 不要 |
-| 主な情報 | ダウンロード商品／制作用の資材または道具／**生成AIによる**（正しい） | 不要 |
-| 属性 | 2件入力済み、**6件未入力** | 「すべての属性 →」から6件を埋める |
-| 説明文 | 冒頭の文章は良い。ただし `**WHAT'S INCLUDED**` の `**` が購入者にもそのまま見える | `**` を消す。AI開示文、受け取り方法、ライセンスがあるか確認（3-B） |
-| ダウンロードファイル | PDF | リンクの動作を確認し（6章）、説明文に受け取り方法を書く |
-| 返品ポリシー | 返品・交換不可（ダウンロード商品の標準） | 不要 |
-| ショップセクション | 未設定 | 作って割り当てる（2章） |
-| GPSR（EUの製品安全規則） | 未入力（必須項目ではない） | 優先度は低い（7章） |
-| 1枚目の画像 | 文字が小さい | 作り直す（診断の2-1） |
+| タイトル | 良い（変更不要） | 点数と `Commercial Use` を入れる（3-A） |
+| タグ | 13個設定済み。`floral png` と `oriental clipart` を差し替え | 13個設定済み。`cat lover gift` と `digital download` を差し替え |
+| カテゴリ | クリップアート＆画像ファイル（正しい） | 同じ（正しい） |
+| 主な情報 | 生成AIによる（正しい） | 同じ（正しい） |
+| 属性 | 6件未入力 | 6件未入力 |
+| 説明文 | `**` がそのまま表示される | **内容はとても良い**（サイズ、用途、受け取り方法、ライセンス、AI開示）。ただし `**` が5か所そのまま表示され、点数の記載がない |
+| ダウンロード | PDF | PDF（Googleドライブのリンク）。6章で動作を確認 |
+| 返品ポリシー | 返品・交換不可（標準） | 同じ |
+| ショップセクション | 未設定 | 未設定 |
+| 1枚目の画像 | 文字が小さい | 文字が小さい。点数の表記をそろえる |
 
-バレンタインとクリスマスも、同じ画面で同じ点を確認する。
+**残り**: クリスマスも同じ画面で、同じ点を確認する（3-C）。
 
 ---
 
 ## 1. 「タグ」とは
 
-**タグは、商品ごとに設定する検索キーワード**のこと。
+**タグは、商品ごとに設定する検索キーワード**のこと。1商品につき**最大13個**、1個**20文字以内**。購入者がEtsyで検索した言葉と、タイトル・タグ・属性が照合され、一致した商品が検索結果に表示される。購入者には基本的に見えない。
 
-- 1商品につき**最大13個**、1個**20文字以内**
-- 購入者がEtsyで検索した言葉と、タイトル・タグ・属性が照合され、一致した商品が検索結果に表示される
-- 購入者には基本的に見えない、商品の「裏側の設定」
-- 旧正月は13個とも入っていた。残りの2商品も同じように入っているか確認する
+**良いタグの条件**
+- 購入者（素材を探している人）が実際に検索しそうな言葉
+- 商品に実際に含まれているものを表している
+- タイトルにまだない言葉を足すと、検索の入口が増える
+- 広すぎる言葉（`digital download`、`floral png` など）や、完成品を探す人向けの言葉（`cat lover gift` など）は効果が薄い
 
 ### 編集の場所
-**スマホ（Etsy Sellerアプリ）**
-出品一覧 → 商品をタップ → **「商品」タブ** → 各項目の横にある**鉛筆マーク**（タグ、属性、説明文など）
-
-**パソコン**
-ショップマネージャー → 出品 → 商品をクリック → 「詳細」の中の「タグ」欄。1つ入力するごとに「追加」を押す
+**スマホ（Etsy Sellerアプリ）**: 出品一覧 → 商品をタップ → **「商品」タブ** → 各項目の横の**鉛筆マーク**
+**パソコン**: ショップマネージャー → 出品 → 商品をクリック → 「詳細」の中の「タグ」欄。1つ入力するごとに「追加」を押す
 
 ---
 
-## 2. 作業の順番（1商品あたり15〜20分）
+## 2. 作業の順番（1商品あたり約15分）
 
-1. **説明文を整える**（3章のテキストを使う）。Etsyの説明文は書式なしの文章なので、`**` や `#` などの記号は使わない
-2. **属性**: 「すべての属性 →」から、未入力のものを**全部**埋める（色、テーマなど当てはまるもの）
-3. **タグ**: 3章を見て差し替える
-4. **主な情報**: 「生成AIによる」になっているか確認する（旧正月は設定済み）
-5. **カテゴリ**: `クラフト素材＆道具 › キャンバス＆その他媒体 › ステンシル、テンプレート＆転写紙 › クリップアート＆画像ファイル` になっているか確認する（旧正月は設定済み）
-6. **ショップセクション**: 「＋ ショップセクション」から `Lunar New Year`、`Valentine's Day`、`Christmas` を作り、それぞれ割り当てる。出品が増えたときに、購入者が探しやすくなる
-7. 保存する
+1. **説明文**: 鉛筆マーク → `**` を全部消す（3章の整えた版を丸ごと貼ってもよい）
+2. **属性**: 「すべての属性 →」から、未入力の6件を埋める（色、テーマなど当てはまるもの）
+3. **タグ**: 3章の表のとおり2つ差し替える
+4. **タイトル**: バレンタインだけ差し替える（先に点数を確認する）
+5. **ショップセクション**: 「＋ ショップセクション」から `Valentine's Day`、`Lunar New Year`、`Christmas` を作り、それぞれ割り当てる
+6. 保存する
 
 ---
 
-## 3. 商品別コピペ
+## 3. 商品別
 
-### A. バレンタイン（いま最優先）
+### A. バレンタイン（確認済み・いま最優先）
+
+**最初に点数を確認する**
+1枚目の画像は「41 PNG · Clipart & Seamless Pattern」（パターン1点）だが、タイトルと説明文は「Seamless Patterns」（複数）になっている。実際の内訳（クリップアート○点＋パターン○点）を確認して、**タイトル・説明文・1枚目の画像をそろえる。** 以下は、クリップアート40点＋パターン1点と仮定した例。
 
 **タイトル**
 ```
-Valentine Black Cat Clipart, Watercolor Cats with Roses and Hearts, 40 PNG + Seamless Pattern, Commercial Use
+Valentine Black Cat Clipart, Watercolor Cats with Roses and Hearts, 40 PNG Bundle + Seamless Pattern, Commercial Use
 ```
-※ 点数は実際のファイル数に合わせる。画像では「41 PNG」なので、クリップアート40点＋パターン1点と仮定した。
+- パターンが2点なら `+ 2 Seamless Patterns` にする
+- 今のタイトルにない「点数」と `Commercial Use` は、クリップアートの買い手が必ず確認する情報
 
-**タグ**: 今のタグと見比べ、次に当てはまるものを下の参考リストの語と差し替える。
-1. 広すぎる語（例: `floral png`、`clipart` だけ、`png` だけ）
-2. 商品に含まれていない語
-3. `oriental`
+**タグ: 2つだけ差し替える**
 
-**タグ（PC用：参考リスト）**
+| 今のタグ | 差し替え後 | 理由 |
+|---|---|---|
+| `cat lover gift` | `cat sublimation png` | 「猫好きへのプレゼント」は、マグカップやアクセサリーなどの完成品を探す人の言葉で、素材を探す人とずれる。代わりに、主な買い手（昇華転写でグッズを作る人）の言葉を入れる |
+| `digital download` | `digital paper cat` | ほぼすべてのダウンロード商品に当てはまり、この商品の特徴を表さない（ダウンロード商品であることは、Etsyが設定から把握している）。代わりに、セットのパターンを探す人の言葉（デジタルペーパー）を入れる |
+
+差し替え後の13個（確認用）:
+**タグ（PC用：差し替え後）**
 ```
-valentine clipart, black cat clipart, valentine cat png, valentines day png, watercolor cat png, romantic clipart, rose heart clipart, valentine sticker, cat sublimation png, seamless pattern, digital paper cat, commercial use png, scrapbook clipart
+valentine cat, black cat clipart, valentine clipart, watercolor cat, cat sublimation png, romantic clipart, valentine png, cute black cat, heart clipart, floral cat clipart, vintage valentine, commercial use png, digital paper cat
 ```
-**タグ（アプリ用：参考リスト）**
+**タグ（アプリ用：差し替え後）**
 ```
-valentine clipart
+valentine cat
 black cat clipart
-valentine cat png
-valentines day png
-watercolor cat png
-romantic clipart
-rose heart clipart
-valentine sticker
+valentine clipart
+watercolor cat
 cat sublimation png
-seamless pattern
-digital paper cat
+romantic clipart
+valentine png
+cute black cat
+heart clipart
+floral cat clipart
+vintage valentine
 commercial use png
-scrapbook clipart
+digital paper cat
 ```
 
-**説明文**
+**説明文: 今の文章を活かして、次の点だけ直す**
+- `**` を5か所消す
+- `WHAT YOU WILL RECEIVE` の先頭に点数の行を足す
+- `PERFECT FOR` に昇華転写（sublimation）の行を足す（新しいタグと合わせる）
+- AIの一文を、出品画面の「生成AIによる」と合う、はっきりした表現にする（`with AI assistance` → `using AI image-generation tools`）
+- `Kagi Tale` → `KagiTale`（ショップ名に統一）
+
+直した版（そのまま貼れる。点数は実際の内容に合わせる）:
 ```
-Valentine Black Cat Clipart – Watercolor-Style Cats with Roses & Hearts
+Celebrate love with this charming Valentine Black Cat Clipart Collection by KagiTale!
 
-Bring a romantic touch to your Valentine's Day projects with this collection of black cats, red roses, hearts and gifts in a soft watercolor style.
+Featuring adorable black cats, romantic roses, hearts, ribbons, chocolates, and elegant gifts in a soft vintage watercolor style.
 
-WHAT'S INCLUDED
-• 40 PNG clipart with transparent background
-• 1 seamless pattern
-• 300 DPI, high resolution
-• Instant download: after purchase, you'll receive a PDF with a link to download all files
+WHAT YOU WILL RECEIVE
+
+- 40 PNG clipart + 1 seamless pattern
+- High-resolution PNG clipart
+- Clipart size: 3000 × 3000 pixels
+- Seamless pattern: 4000 × 4000 pixels
+- 300 DPI
+- Transparent backgrounds for individual clipart
 
 PERFECT FOR
-Valentine cards, stickers, scrapbooking, junk journals, sublimation, mugs, t-shirts, invitations, gift tags and social media posts.
 
-LICENSE
-✔ Personal and commercial use on products you make and sell (stickers, mugs, apparel, cards, etc.)
-✘ Do not resell, share or redistribute the digital files themselves, or include them in other clipart, digital paper or template products.
+- Valentine's Day cards
+- Scrapbooking
+- Invitations
+- Stickers
+- Gift tags
+- Digital crafts
+- Handmade gifts
+- Sublimation projects (mugs, t-shirts, tote bags)
+- Print-on-demand designs
 
-ABOUT THIS ARTWORK
-These illustrations were created by KagiTale using AI image-generation tools. Every design was selected and prepared as a transparent PNG file by KagiTale.
+HOW TO DOWNLOAD
+
+After purchase, download the PDF containing your Google Drive access link. Follow the link to download your files.
+
+COMMERCIAL USE
+
+Personal and commercial use is permitted in accordance with the included license. Reselling, sharing, or redistributing the original digital files is not permitted.
 
 PLEASE NOTE
-• This is a digital download. No physical item will be shipped.
-• Colors may look slightly different depending on your screen or printer.
-• Because this is a digital product, returns and exchanges are not accepted. If you have any problem with your files, please message me – I'm happy to help.
 
-Thank you for visiting KagiTale – a lucky cat, a magical tale.
+This is a digital product. No physical item will be shipped.
+
+These illustrations were created using AI image-generation tools and curated by KagiTale.
+
+Thank you for supporting KagiTale.
+Happy creating!
 ```
 
 ---
 
-### B. 旧正月（いま最優先。2027年の旧正月は2/6）
+### B. 旧正月（確認済み・いま最優先。2027年の旧正月は2/6）
 
 **タイトル**: 今のままでよい（変更不要）
 
-**タグ**: 今の13個はおおむね良い。**2つだけ差し替える。**
+**タグ: 2つだけ差し替える**
 
 | 今のタグ | 差し替え後 | 理由 |
 |---|---|---|
 | `floral png` | `red lantern clipart` | 「花のPNG」全般と競合して広すぎる。セットに入っている赤い提灯の方が具体的（提灯が入っていなければ `spring festival png`） |
-| `oriental clipart` | `cat sublimation png` | 「oriental」は、人に対して使うと差別的と受け取られることがあり、避けるのが無難。代わりに主な買い手（昇華転写でグッズを作る人）の検索語を入れる |
+| `oriental clipart` | `cat sublimation png` | 「oriental」は、人に対して使うと差別的と受け取られることがあり、避けるのが無難。代わりに主な買い手（昇華転写でグッズを作る人）の言葉を入れる |
 
 差し替え後の13個（確認用）:
 **タグ（PC用：差し替え後）**
@@ -159,43 +189,23 @@ scrapbook clipart
 cat sublimation png
 ```
 
-**説明文**（今の冒頭2段落を活かした版）
-```
-Celebrate the Lunar New Year with charming black cats, beautiful camellia flowers, and elegant Asian-inspired decorations.
-
-This watercolor-style collection by KagiTale combines traditional Japanese elegance with festive details, perfect for adding warmth and charm to your creative projects.
-
-WHAT'S INCLUDED
-• 40 PNG clipart with transparent background
-• 2 seamless patterns
-• 300 DPI, high resolution
-• Instant download: after purchase, you'll receive a PDF with a link to download all files
-
-PERFECT FOR
-Lunar New Year cards, invitations, red envelope designs, stickers, scrapbooking, sublimation, mugs, t-shirts and social media posts.
-
-LICENSE
-✔ Personal and commercial use on products you make and sell (stickers, mugs, apparel, cards, etc.)
-✘ Do not resell, share or redistribute the digital files themselves, or include them in other clipart, digital paper or template products.
-
-ABOUT THIS ARTWORK
-These illustrations were created by KagiTale using AI image-generation tools. Every design was selected and prepared as a transparent PNG file by KagiTale.
-
-PLEASE NOTE
-• This is a digital download. No physical item will be shipped.
-• Colors may look slightly different depending on your screen or printer.
-• Because this is a digital product, returns and exchanges are not accepted. If you have any problem with your files, please message me – I'm happy to help.
-
-Thank you for visiting KagiTale – a lucky cat, a magical tale.
-```
-- 今の説明文は「もっと見る」の先が見えていない。全部差し替えてもよいし、今の文を残して、足りないブロック（特に `ABOUT THIS ARTWORK` と `LICENSE`）だけ足してもよい。
-- 説明文中の「Kagi Tale」はショップ名に合わせて「KagiTale」にそろえた。
+**説明文**: 冒頭の2段落は良い。`**WHAT'S INCLUDED**` 以降もバレンタインと同じように、次の5つがそろっているか確認する。足りないものは8章のテンプレートから足し、`**` は全部消す。
+- [ ] 点数（`40 PNG clipart + 2 seamless patterns`）とサイズ・解像度
+- [ ] 使い道（PERFECT FOR）
+- [ ] 受け取り方法（HOW TO DOWNLOAD：PDFのGoogleドライブリンク）
+- [ ] ライセンス（COMMERCIAL USE）
+- [ ] AIの一文（`These illustrations were created using AI image-generation tools and curated by KagiTale.`）
 
 ---
 
-### C. クリスマス（タグの確認とAI開示は今やる。タイトルの見直しは来年8〜9月でよい）
+### C. クリスマス（未確認）
 
-**タグ**: バレンタインと同じ基準で、今のタグと見比べる。
+旧正月・バレンタインと同じ画面で、次を確認する。
+- [ ] **タグ**: 13個あるか。広すぎる語（`digital download`、`floral png` など）、完成品を探す人向けの語（`cat lover gift` など）、`oriental` があれば、下の参考リストの語と差し替える
+- [ ] **説明文**: `**` を消す。点数、受け取り方法、ライセンス、AIの一文があるか
+- [ ] **属性**: 未入力を埋める
+- [ ] **主な情報**: 「生成AIによる」になっているか
+- [ ] **ショップセクション**: `Christmas` に割り当てる
 
 **タグ（PC用：参考リスト）**
 ```
@@ -218,52 +228,22 @@ seamless pattern
 commercial use png
 ```
 
-**説明文**
-```
-Christmas Black Cat Clipart – Watercolor-Style PNG Bundle
-
-A cozy collection of black cats in Santa hats with gifts, wreaths, stockings, snowmen, gingerbread and more, in a soft watercolor style.
-
-WHAT'S INCLUDED
-• 40 PNG clipart with transparent background
-• 2 seamless patterns
-• 300 DPI, high resolution
-• Instant download: after purchase, you'll receive a PDF with a link to download all files
-
-PERFECT FOR
-Christmas cards, gift tags, stickers, scrapbooking, sublimation, mugs, t-shirts, ornaments, invitations and social media posts.
-
-LICENSE
-✔ Personal and commercial use on products you make and sell (stickers, mugs, apparel, cards, etc.)
-✘ Do not resell, share or redistribute the digital files themselves, or include them in other clipart, digital paper or template products.
-
-ABOUT THIS ARTWORK
-These illustrations were created by KagiTale using AI image-generation tools. Every design was selected and prepared as a transparent PNG file by KagiTale.
-
-PLEASE NOTE
-• This is a digital download. No physical item will be shipped.
-• Colors may look slightly different depending on your screen or printer.
-• Because this is a digital product, returns and exchanges are not accepted. If you have any problem with your files, please message me – I'm happy to help.
-
-Thank you for visiting KagiTale – a lucky cat, a magical tale.
-```
-
 ---
 
 ## 4. AI開示について（必須）
 
-旧正月の「主な情報」は **生成AIによる** に設定済みで、これは正しい。加えて、**説明文の中にも開示文を入れる**。Etsyのルールは "Sellers must disclose within their listing description if an item is created with the use of AI."（AIを使って作った商品は、説明文で開示しなければならない）。
+開示の方法は2つ。**両方やる**。
+1. 出品画面の「主な情報」を **生成AIによる** にする（旧正月・バレンタインは設定済み）
+2. **説明文の中にも書く**。Etsyのルールは "Sellers must disclose within their listing description if an item is created with the use of AI."（AIを使って作った商品は、説明文で開示しなければならない）
 
-上の説明文の `ABOUT THIS ARTWORK` がその開示部分。**実際にやった作業だけを書く**こと。
+バレンタインの説明文には、すでに開示文がある（`These illustrations were created with AI assistance and curated by Kagi Tale.`）。より明確にするなら、**実際にやった作業に合わせて**次のどちらかにする。
 
 | 実際の作業 | 開示文 |
 |---|---|
-| 生成して選んだだけ | `These illustrations were created by KagiTale using AI image-generation tools and curated by KagiTale.` |
-| 背景を消した、色や形を直した、高解像度化した | `These illustrations were created by KagiTale using AI image-generation tools, then selected, edited and prepared as transparent PNG files by KagiTale.` |
+| 生成して選んだだけ | `These illustrations were created using AI image-generation tools and curated by KagiTale.` |
+| 背景を消した、色や形を直した、高解像度化した | `These illustrations were created using AI image-generation tools, then selected, edited and prepared as transparent PNG files by KagiTale.` |
 
-和訳: 「このイラストはKagiTaleが画像生成AIを使って制作し、選定・編集して透過PNGに仕上げたものです」
-
-**禁止**: `handmade`、`hand-painted`、`hand-drawn` など、手で作った・描いたと受け取れる表現。`watercolor-style`（水彩風）は画風の説明なので問題ない。
+**禁止**: `handmade`、`hand-painted`、`hand-drawn` など、この商品を手で作った・描いたと受け取れる表現。`watercolor style`（水彩風）は画風の説明なので問題ない。`PERFECT FOR` の `Handmade gifts` は「購入者が手作りギフトに使える」という用途の説明なので問題ない。
 
 ---
 
@@ -280,16 +260,15 @@ Thank you for visiting KagiTale – a lucky cat, a magical tale.
 
 ---
 
-## 6. ダウンロードファイル（PDF）のチェック
+## 6. ダウンロード用PDF（Googleドライブのリンク）のチェック
 
-購入者が受け取るのはPDFファイル。PDFにダウンロードリンクを入れている場合は、次を確認する。**リンクが開けないと、悪いレビューに直結する。**
+購入者はPDFを受け取り、その中のGoogleドライブのリンクからファイルをダウンロードする。**リンクが開けないと、悪いレビューに直結する。** 3商品とも確認する。
 
 - [ ] ログインしていない状態（シークレットウィンドウ）で、PDF内のリンクからダウンロードできる
-- [ ] Googleドライブなどの共有設定が「リンクを知っている全員」になっている
-- [ ] ダウンロードにメール登録やログインが不要になっている
+- [ ] Googleドライブの共有設定が「リンクを知っている全員」（閲覧者）になっている
 - [ ] スマホでもリンクが開ける
-- [ ] PDFに、ショップ名、ダウンロードリンク、ライセンスの要約、お礼の一言、ショップへのリンク（他のセットの案内）を入れる
-- [ ] 説明文に受け取り方法（`you'll receive a PDF with a link to download all files`）を書いた
+- [ ] PDFに、ショップ名、ダウンロードリンク、ライセンス、お礼の一言、ショップへのリンク（他のセットの案内）が入っている
+- [ ] 共有フォルダのファイルを後から消したり移動したりしない（リンクが切れる）
 
 参考: Etsyのダウンロードファイルは、1ファイル20MBまで、最大5ファイル。容量が収まるなら、ZIPを直接アップロードするとリンク切れの心配がない。
 
@@ -303,15 +282,58 @@ Thank you for visiting KagiTale – a lucky cat, a magical tale.
 
 ---
 
-## 8. AIクリップアートの品質チェックリスト
+## 8. 付録：新しく出品するときの説明文テンプレート
+
+KagiTaleの今の説明文の構成をもとに、`**` を使わない形にしたもの。派生商品（4章）を出すときに使う。`[ ]` の部分を書き換える。
+
+```
+[1文目: 何のセットか。例: Celebrate spring with this charming Sakura Black Cat Clipart Collection by KagiTale!]
+
+[2文目: 入っているモチーフと画風。例: Featuring adorable black cats, cherry blossoms, ... in a soft watercolor style.]
+
+WHAT YOU WILL RECEIVE
+
+- [40] PNG clipart + [2] seamless patterns
+- Clipart size: 3000 × 3000 pixels
+- Seamless patterns: 4000 × 4000 pixels
+- 300 DPI
+- Transparent backgrounds for individual clipart
+
+PERFECT FOR
+
+- [Cards / Scrapbooking / Invitations / Stickers / Gift tags]
+- Sublimation projects (mugs, t-shirts, tote bags)
+- Print-on-demand designs
+
+HOW TO DOWNLOAD
+
+After purchase, download the PDF containing your Google Drive access link. Follow the link to download your files.
+
+COMMERCIAL USE
+
+Personal and commercial use is permitted in accordance with the included license. Reselling, sharing, or redistributing the original digital files is not permitted.
+
+PLEASE NOTE
+
+This is a digital product. No physical item will be shipped.
+
+These illustrations were created using AI image-generation tools and curated by KagiTale.
+
+Thank you for supporting KagiTale.
+Happy creating!
+```
+
+---
+
+## 9. AIクリップアートの品質チェックリスト
 
 AIクリップアートは出品数が多く、**品質と一貫性**で差がつく。商用利用目的の購入者ほど細かく見る。
 
 - [ ] **形の崩れがない**: 足やしっぽの本数、肉球、ひげ、花びら、文字のような模様の崩れ
 - [ ] **透過がきれい**: 暗い背景に乗せて確認する。白いふちや背景の残りがないか
-- [ ] **解像度が本物**: 拡大してもぼやけないか（長辺3000px以上が目安）。300 DPIの設定
+- [ ] **解像度が十分**: バレンタインはクリップアート3000×3000px、パターン4000×4000pxで十分。拡大してぼやけていないかも確認する
 - [ ] **猫のデザインがそろっている**: 顔つき、目の色、首輪など。シリーズとして集めたくなる
-- [ ] **ファイルが整理されている**: ファイル名（例: `KagiTale_LunarNewYear_01.png`）とライセンスのテキストを同梱
+- [ ] **ファイルが整理されている**: ファイル名（例: `KagiTale_Valentine_01.png`）とライセンスのテキストを同梱
 - [ ] **使っている画像生成AIの利用規約を確認**: 生成画像の商用利用と、素材としての販売が認められているか（無料プランは制限がある場合あり）
 - [ ] **他人の権利に触れない**: 特定の作家名やキャラクター名、ブランド名をプロンプトに使わない。有名キャラクターに似ていないか確認する
 
