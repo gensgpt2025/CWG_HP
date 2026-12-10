@@ -98,10 +98,83 @@ Hi, I'm the creator behind KagiTale. I live in Japan and love cats, seasonal tra
 
 ---
 
+## 5. 写真・動画・リンク
+
+About欄には文章のほかに、写真・動画・リンクを入れられる。About欄が埋まっているかどうかは、Etsyの検索評価（顧客体験のスコア）にも含まれる。写真まで必要かは公表されていないが、埋めておく方が安全。新しく作り込まず、手持ちの素材で済ませればよい。
+
+### 写真（最大5枚、キャプション付き）
+
+- 形式は JPG / PNG / GIF。1枚2MBまで
+- 表示は横長（760×468px）に切り抜かれる。**1520×936px** で作り、大事なものは真ん中に寄せる。JPGで保存すると2MBに収まりやすい
+- AIで作った「作業場」や「筆で描いている手元」の写真は載せない。AIの作品を手描きに見せることになる
+- キャプションでも `handmade`、`hand-painted` など、手で描いたと受け取れる言葉は使わない
+
+| # | 写真 | キャプション（コピペ用） |
+|---|---|---|
+| 1 | ロゴ（クリスマス仕様ではない通年版）を横長にしたもの | `KagiTale: a lucky cat, a magical tale.` |
+| 2 | しっぽの曲がった黒猫のイラスト | `A kagi-shippo cat. Its hooked tail is said to catch good luck and bring it home.` |
+| 3 | 3セット（クリスマス・旧正月・バレンタイン）のコラージュ | `Seasonal collections: Christmas, Lunar New Year and Valentine's Day.` |
+| 4 | 使用例のモックアップ（マグ、カードなど） | `Use them on mugs, cards, stickers, scrapbooks and more.` |
+| 5 | 実際の作業画面のスクリーンショット（透過の確認、パターンのつなぎ目の確認など） | `Behind the scenes: checking every PNG and pattern before it goes into a bundle.` |
+
+和訳
+1. KagiTale：幸運の猫と、魔法の物語。
+2. かぎしっぽの猫。曲がったしっぽで幸運を引っかけて、家に運んでくると言われています。
+3. 季節のコレクション：クリスマス、旧正月、バレンタイン。
+4. マグ、カード、ステッカー、スクラップブックなどに使えます。
+5. 制作の裏側：セットに入れる前に、PNGとパターンをひとつずつ確認しています。
+
+5は実際にやっている作業の画面だけを使う。なければ4枚でよい。
+
+### 動画（アプリの「おすすめ動画」）
+
+- 出品に使っているマグやポストカードのモックアップ動画を流用してよい
+- 新しく作るなら15〜30秒。ロゴ → 3セット → モックアップ → 最後に `Instant download / Commercial use`
+- 音なしでも伝わる作りにする
+- 余裕があれば、パターンのつなぎ目を確認している画面の録画（早送り）など、制作の裏側を見せるのもよい
+- 長さの上限はEtsyの公式ヘルプに書かれていない（古い案内では MP4 / MOV、300MBまで、2分以内を推奨）。短い方が最後まで見てもらえる
+
+### リンク（About欄の「Around the Web」）
+
+ショップマネージャー → 販売チャネルのショップ名の横にある**鉛筆マーク** → About欄 → **Around the Web**。プルダウンで Website / Blog / Instagram / Pinterest などを選び、URLを貼る。アプリで見つからなければ、ブラウザ版のショップマネージャーから入れる。
+
+| 可否 | 内容 |
+|---|---|
+| OK | 作品を見せるだけのギャラリー（黒庵堂の画廊）、SNS、Pinterest |
+| NG | 同じ作品をEtsy以外で売っているページへのリンク |
+| NG | 「サイトで買うと安い」など、Etsy以外での購入をすすめる書き方 |
+| NG | 商品説明文にURLを書く（クリックできないうえ、外部への誘導とみなされることがある） |
+
+Etsyの規約では、Etsyのショップにある商品をほかの場所で買うようすすめることが禁止されている。画廊で作品を販売もしているなら、販売ページではなく、見るだけのページにリンクする。
+
+### 逆向き（画廊 → Etsy）が本命
+
+閲覧数を直接増やせるのはこちら。Etsyの外から来た人は、そのまま閲覧数になる。
+
+- 画廊に「Shop on Etsy」（日本語なら「Etsyショップで見る」）のボタンを置く。作品ごとに、その作品が入っている商品ページへリンクできるとなおよい
+- ショップへのリンクは今の `https://kagitale.etsy.com` の形を使う
+- **Share & Save**（無料・任意）に参加しておくと、自分で貼ったリンクから来た人が30日以内に注文したとき、注文額の4%がEtsyから返ってくる
+  - 対象は `ショップ名.etsy.com` の形のリンク。商品ページのリンクは、ショップマネージャーかセラーアプリの共有ボタンから取る
+  - 商品説明文やメッセージの中のリンクは対象外
+  - Creator Co（Etsyのアフィリエイト）とは併用できない
+- 画廊の作品説明も「AIで制作」とEtsyにそろえる。話が食い違うと信頼を落とす
+
+### 参考
+
+- [How to Edit Your Shop's About Section（Etsyヘルプ）](https://help.etsy.com/hc/en-gb/articles/115015628487-How-to-Edit-Your-Shop-s-About-Section)
+- [Off-platform transactions（Etsyの規約）](https://www.etsy.com/legal/policy/off-platform-transactions/1254654515806)
+- [Etsy Clarifies Offsite Linking Policies（EcommerceBytes）](https://www.ecommercebytes.com/?p=6938)
+- [How to Save on Etsy Fees with the Share & Save Program（Etsyヘルプ）](https://help.etsy.com/hc/en-us/articles/16981332744087-How-to-Save-on-Etsy-Fees-with-the-Share-Save-Programme)
+- [Share & Save Program Terms（Etsy）](https://www.etsy.com/legal/policy/etsys-share-save-terms-program-terms/1162874007996)
+- [Shop Video for your About section（Etsyコミュニティ）](https://community.etsy.com/t5/A-Guide-to-Prints-Printables/Shop-Video-for-your-About-section/td-p/108293834)
+- [How to Promote Your Shop on Social Media（Etsy Seller Handbook）](https://www.etsy.com/seller-handbook/article/how-to-promote-your-shop-on-social-media/67566541862)
+
+---
+
 ## 確認してほしいこと
 
 - **実際と違う部分は直す。** 特に「I'm a small creator based in Japan（日本で活動）」と「I carefully select each image, check the details, and prepare it as...（1枚ずつ選び、細部を確認して仕上げる）」の2か所
 - **AIを使っていることを正直に書いている。** About文での開示は必須ではないが、商品説明文と同じく書いておくと、ショップ全体で話が一貫し、信頼につながる
 - `handmade`、`hand-painted` など、手で描いたと受け取れる言葉は使っていない
-- About欄には写真を最大5枚まで載せられる。黒猫のロゴ、各セットのコラージュ、かぎしっぽの黒猫のイラストなどを入れると、物語が伝わりやすい
-- Pinterestを始めたら、About欄の「リンク」にPinterestのURLを追加する
+- 写真・動画・リンクの入れ方は「5. 写真・動画・リンク」にまとめた
+- Pinterestを始めたら、About欄の「Around the Web」にPinterestのURLも追加する
